@@ -1,0 +1,11 @@
+C:\Users\hanan\Desktop\maya\cli-test\SampleClassification\SampleClassification.Model\bin\Debug\netstandard2.0\MLModel.zip
+C:\Users\hanan\Desktop\maya\cli-test\SampleClassification\SampleClassification.Model\bin\Debug\netstandard2.0\SampleClassification.Model.deps.json
+C:\Users\hanan\Desktop\maya\cli-test\SampleClassification\SampleClassification.Model\bin\Debug\netstandard2.0\SampleClassification.Model.dll
+C:\Users\hanan\Desktop\maya\cli-test\SampleClassification\SampleClassification.Model\bin\Debug\netstandard2.0\SampleClassification.Model.pdb
+C:\Users\hanan\Desktop\maya\cli-test\SampleClassification\SampleClassification.Model\obj\Debug\netstandard2.0\SampleClassification.Model.csproj.AssemblyReference.cache
+C:\Users\hanan\Desktop\maya\cli-test\SampleClassification\SampleClassification.Model\obj\Debug\netstandard2.0\SampleClassification.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hanan\Desktop\maya\cli-test\SampleClassification\SampleClassification.Model\obj\Debug\netstandard2.0\SampleClassification.Model.AssemblyInfoInputs.cache
+C:\Users\hanan\Desktop\maya\cli-test\SampleClassification\SampleClassification.Model\obj\Debug\netstandard2.0\SampleClassification.Model.AssemblyInfo.cs
+C:\Users\hanan\Desktop\maya\cli-test\SampleClassification\SampleClassification.Model\obj\Debug\netstandard2.0\SampleClassification.Model.csproj.CoreCompileInputs.cache
+C:\Users\hanan\Desktop\maya\cli-test\SampleClassification\SampleClassification.Model\obj\Debug\netstandard2.0\SampleClassification.Model.dll
+C:\Users\hanan\Desktop\maya\cli-test\SampleClassification\SampleClassification.Model\obj\Debug\netstandard2.0\SampleClassification.Model.pdb
